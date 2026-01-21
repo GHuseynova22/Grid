@@ -1,0 +1,64 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.grid-temp{
+    display: grid;
+    padding: 20px;
+  background-color: rgb(12, 12, 84);
+    gap: 10px;
+    grid-template-columns: repeat(4, 2fr);
+    grid-template-rows:  200px 200px 200px 200px ;
+    grid-template-areas: 
+   "A B B C"
+    "A E F G"
+    "A L M G";
+}
+
+.grid-temp .temp{
+    background-color: rgb(119, 119, 203);
+    padding: 10px;
+}
+
+
+.grid-temp .temp:nth-child(1){
+      grid-area: A;
+      background-color: green;
+}
+
+.grid-temp .temp:nth-child(2){
+      grid-area: B;
+      background-color: green;
+}
+
+.grid-temp .temp:nth-child(3){
+      grid-area: C;
+      background-color: red;
+}
+
+.grid-temp .temp:nth-child(4){
+      grid-area: E;
+      background-color:orange;
+}
+
+.grid-temp .temp:nth-child(5){
+      grid-area: F;
+      background-color: red;
+}
+
+.grid-temp .temp:nth-child(6){
+      grid-area: G;
+      background-color:green;
+}
+
+.grid-temp .temp:nth-child(7){
+      grid-area: L;
+      background-color: red;
+}
+
+.grid-temp .temp:nth-child(8){
+      grid-area: M;
+      background-color: orange;
+}
